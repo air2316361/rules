@@ -1,8 +1,28 @@
+# 明日方舟 国服
+- DOMAIN,ak-conf.hypergryph.com
+- DOMAIN,ak-webview.hypergryph.com
+- DOMAIN,as.hypergryph.com
+- DOMAIN,ak-gs-b.hypergryph.com
+# 明日方舟 国服官网
+- DOMAIN,ak.hypergryph.com
 # 终末地 国服
-DOMAIN,game-config.hypergryph.com
-DOMAIN,launcher.hypergryph.com
-DOMAIN,u8.hypergryph.com
-DOMAIN,beyond-cn.hypergryph.com
-DOMAIN,beyond-cn2.hypergryph.com
-# 终末地 官网
-DOMAIN,endfield.hypergryph.com
+- DOMAIN,game-config.hypergryph.com
+- DOMAIN,launcher.hypergryph.com
+- DOMAIN,u8.hypergryph.com
+- DOMAIN,beyond-cn.hypergryph.com
+- DOMAIN,beyond-cn2.hypergryph.com
+- DOMAIN,ef-webview.hypergryph.com
+# 终末地 国服官网
+- DOMAIN,endfield.hypergryph.com
+- DOMAIN,web-news.hypergryph.com
+# 终末地 国际服官网
+- DOMAIN,endfield.gryphline.com
+- DOMAIN,web-news.gryphline.com
+# 终末地 国际服
+- DOMAIN,game-config.gryphline.com
+- DOMAIN,launcher.gryphline.com
+- DOMAIN,as.gryphline.com
+- DOMAIN,u8.gryphline.com
+- DOMAIN,beyond-asiapacific.gryphline.com
+- DOMAIN,beyond-euandus.gryphline.com
+- DOMAIN,ef-webview.gryphline.com
