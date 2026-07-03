@@ -38,8 +38,8 @@ rule-providers:
     path: ./ruleset/BanLog.yaml
     interval: 86400
 rules:
-  - RULE-SET,gameserver,放行
-  - RULE-SET,banlog,拦截
+  - RULE-SET,GameServer,放行
+  - RULE-SET,BanLog,拦截
   - RULE-SET,BanAD,拦截
   - RULE-SET,BanProgramAD,拦截
   - MATCH,放行
