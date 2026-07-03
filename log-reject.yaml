@@ -9,37 +9,37 @@ proxy-groups:
     proxies:
       - REJECT
 rule-providers:
-  banad:
+  BanAD:
     type: http
     behavior: classical
     format: text
     url: https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanAD.list
-    path: ./ruleset/banad.yaml
+    path: ./ruleset/BanAD.yaml
     interval: 86400
-  banprogramad:
+  BanProgramAD:
     type: http
     behavior: classical
     format: text
     url: https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/BanProgramAD.list
-    path: ./ruleset/banprogramad.yaml
+    path: ./ruleset/BanProgramAD.yaml
     interval: 86400
-  gameserver:
+  GameServer:
     type: http
     behavior: classical
     format: text
-    url: https://cdn.jsdelivr.net/gh/air2316361/rules@master/My-Direct.txt
-    path: ./ruleset/gameserver.yaml
+    url: https://cdn.jsdelivr.net/gh/air2316361/rules@master/GameServer.list
+    path: ./ruleset/GameServer.yaml
     interval: 86400
-  banlog:
+  BanLog:
     type: http
     behavior: classical
     format: text
-    url: https://cdn.jsdelivr.net/gh/air2316361/rules@master/My-Reject.txt
-    path: ./ruleset/banlog.yaml
+    url: https://cdn.jsdelivr.net/gh/air2316361/rules@master/BanLog.list
+    path: ./ruleset/BanLog.yaml
     interval: 86400
 rules:
   - RULE-SET,gameserver,直连
   - RULE-SET,banlog,拦截
-  - RULE-SET,banad,拦截
-  - RULE-SET,banprogramad,拦截
+  - RULE-SET,BanAD,拦截
+  - RULE-SET,BanProgramAD,拦截
   - MATCH,直连
