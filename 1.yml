@@ -116,13 +116,13 @@ proxies:
     flow: xtls-rprx-vision
     packet-encoding: xudp
     tls: true
-    servername: sin.ngt.cc.cd
+    servername: www.bing.com
     alpn:
       - h2
       - http/1.1
     client-fingerprint: chrome
     skip-cert-verify: true
-    name-cert-verify: sin.ngt.cc.cd
+    name-cert-verify: www.bing.com
     reality-opts:
       public-key: EUghUoIGq0ZevqXPFUcUGXabm6q__juYzp33IsV6fCs
       short-id: 5d8f47c53b097d63
